@@ -18,7 +18,7 @@ public class MyDataApplication {
     @Bean
     CommandLineRunner run(SQLMovieDAO movieDAO) {
         return args -> {
-            String title = "Obsession";
+            String title = "Nightmare on Elm Street";
             List<MovieEntity> results = movieDAO.search(title);
             if(results.isEmpty()) {
                 System.out.println("No movies found containing '" + title + "' in the title.");

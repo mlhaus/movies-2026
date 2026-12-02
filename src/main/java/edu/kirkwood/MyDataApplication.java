@@ -11,20 +11,20 @@ import java.util.List;
 
 @SpringBootApplication
 public class MyDataApplication {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         SpringApplication.run(MyDataApplication.class, args);
     }
 
-    @Bean
-    CommandLineRunner run(SQLMovieDAO movieDAO) {
-        return args -> {
-            String title = "Nightmare on Elm Street";
-            List<MovieEntity> results = movieDAO.search(title);
-            if(results.isEmpty()) {
-                System.out.println("No movies found containing '" + title + "' in the title.");
-            } else {
-                results.forEach(System.out::println);
-            }
-        };
-    }
+//    @Bean
+//    CommandLineRunner run(SQLMovieDAO movieDAO) {
+//        return args -> {
+//            String title = "Nightmare on Elm Street";
+//            List<MovieEntity> results = movieDAO.search(title);
+//            if(results.isEmpty()) {
+//                System.out.println("No movies found containing '" + title + "' in the title.");
+//            } else {
+//                results.forEach(System.out::println);
+//            }
+//        };
+//    }
 }
